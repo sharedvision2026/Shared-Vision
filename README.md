@@ -34,7 +34,7 @@ Nothing reaches the live site until it is merged into `main`.
 - **Spanish:** someone who speaks Spanish should read `es/index.html` and `es/pacientes.html`. Points worth a look first: "chequeo" vs "examen de la vista", "lentes" vs "espejuelos", "la clínica móvil" vs "la van", and the seven eye checks.
 - **Partners:** confirm Chosen 300 Ministries, The Common Place and Bethesda Project are happy with their logos on the site.
 - **Clinical wording:** someone on the clinical side should read the seven checks on For patients and the condition names on Impact.
-- **Search engines:** delete `vercel.json`. It tells search engines not to list the site while it is a preview.
+- **Search engines** — Keep public page URLs in `sitemap.xml` in sync with their canonical links. Submit the sitemap in Google Search Console.
 
 ## Files at a glance
 
